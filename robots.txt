@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /admin.php
+Disallow: /admin.js
+Disallow: /admin-login.js
+Disallow: /api.php
+Disallow: /upload.php
+Disallow: /uploads/
+
+Sitemap: https://mainrugs.site/sitemap.xml

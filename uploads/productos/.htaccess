@@ -1,0 +1,5 @@
+# Carpeta de solo imágenes: no permitir ejecución de scripts subidos
+<FilesMatch "\.(php|php\d|phtml|pl|py|cgi|sh|asp|aspx)$">
+    Require all denied
+</FilesMatch>
+Options -Indexes
